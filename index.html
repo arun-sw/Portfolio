@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arunkumar Murugan — Portfolio</title>
+<title>Arunkumar Murugan | Java Backend &amp; Full Stack Developer</title>
+<meta name="description" content="Arunkumar Murugan, 2026 BCA graduate and Java developer. Explore Spring Boot, React, FastAPI and Java Vector API projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <!-- Bootstrap 5 -->
@@ -171,6 +172,17 @@
   @keyframes fadeUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
   .fu { animation: fadeUp .7s ease both; }
   .d1{animation-delay:.1s} .d2{animation-delay:.25s} .d3{animation-delay:.4s}
+  /* Recruiter-first layout and keyboard navigation */
+  :root { --muted: #aaaac2; }
+  section[id] { scroll-margin-top: 74px; }
+  .hero-section { min-height: auto; padding: 115px 0 75px; }
+  .proj-card h3 { font: 700 1.1rem 'Syne', sans-serif; }
+  a:focus-visible, button:focus-visible { outline: 3px solid #5eead4; outline-offset: 4px; }
+  @media (max-width: 767px) { .hero-section { padding: 94px 0 48px; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
 </style>
 </head>
 <body>
@@ -205,10 +217,10 @@
       <div class="col-lg-6 fu d1">
         
         <h1 class="hero-title"><span class="grad">Arunkumar<br>Murugan</span></h1>
-        <p class="hero-desc">A passionate full-stack developer &amp; BCA student building real-world Java applications, AI-powered chatbots, and modern web solutions. Turning ideas into elegant, functional software.</p>
+        <p class="hero-desc">Java backend and full-stack developer. I build Spring Boot services and React interfaces, and completed a three-month Java Full Stack internship at VollMoon Technologies. I’m a 2026 BCA graduate looking for an entry-level role.</p>
         <div class="d-flex flex-wrap gap-2">
-          <a href="https://github.com/arun-sw" class="btn-grad" target="_blank"><i class="ti ti-brand-github"></i> GitHub</a>
-          <a href="https://linkedin.com/in/arunkumar-murugan-5b6173274" class="btn-out" target="_blank"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+          <a href="#projects" class="btn-grad">View projects <span aria-hidden="true">↓</span></a>
+          <a href="https://linkedin.com/in/arunkumar-murugan-5b6173274" class="btn-out" target="_blank" rel="noopener noreferrer"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
           <a href="mailto:arunml2205@gmail.com" class="btn-out"><i class="ti ti-mail"></i> Email Me</a>
         </div>
       </div>
@@ -218,19 +230,14 @@
             <div class="avatar-circle">AM</div>
             <div>
               <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:18px;">Arunkumar Murugan</div>
-              <div style="font-size:12px;color:var(--muted);">Java Full-Stack Developer · BCA Final Year · Coimbatore</div>
+              <div style="font-size:12px;color:var(--muted);">2026 BCA Graduate · Open to relocation</div>
             </div>
           </div>
           <div class="mb-3">
             <span class="stag">Java</span><span class="stag">Spring Boot</span><span class="stag">React</span>
             <span class="stag">Python</span><span class="stag">MySQL</span><span class="stag">MongoDB</span>
           </div>
-          <div class="row g-2 pt-3" style="border-top:1px solid var(--border)">
-            <div class="col-3 stat-box"><div class="stat-num">5+</div><div class="stat-label">Languages</div></div>
-            <div class="col-3 stat-box"><div class="stat-num">8+</div><div class="stat-label">Certs</div></div>
-            <div class="col-3 stat-box"><div class="stat-num">80%</div><div class="stat-label">BCA Score</div></div>
-            <div class="col-3 stat-box"><div class="stat-num">2026</div><div class="stat-label">Graduate</div></div>
-          </div>
+          <p class="hero-desc mb-0 pt-3" style="border-top:1px solid var(--border)">Spring Boot · REST APIs · MySQL · Kafka</p>
         </div>
       </div>
     </div>
@@ -251,7 +258,7 @@
             <span class="exp-current-badge"><span class="dot"></span> Currently Working</span>
           </div>
           <div class="exp-org">VollMoon Technologies</div>
-          <div class="exp-meta">2026 · Tiruchirappalli</div>
+          <div class="exp-meta">3-month internship · Completed October 2026 · Tiruchirappalli</div>
           <ul class="exp-list">
             <li>Working on backend application development using <strong>Java and Spring Boot</strong>.</li>
             <li>Developing and learning <strong>Microservices Architecture</strong> and RESTful APIs.</li>
@@ -317,60 +324,33 @@
 </section>
 
 <!-- ═══════════ PROJECTS ═══════════ -->
-<section class="py-5" id="projects">
-  <div class="container py-4">
-    <div class="sec-label">What I've Built</div>
-    <h2 class="sec-title">Projects</h2>
-    <p class="sec-sub mb-5">Academic, self-learning, and real-world projects that demonstrate applied skills across the full stack.</p>
-    <div class="row g-4">
-      <!-- Featured -->
-      <div class="col-12">
-        <div class="proj-card" style="border-color:rgba(108,99,255,0.4);">
-          <div class="proj-stripe s-blue"></div>
-          <div class="d-flex align-items-center justify-content-between mb-3">
-            <div class="proj-icon pi-b mb-0"><i class="ti ti-robot"></i></div>
-            <span style="font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--accent2);background:rgba(0,212,170,0.1);border:1px solid rgba(0,212,170,0.25);padding:3px 10px;border-radius:20px;">⭐ FEATURED PROJECT</span>
-          </div>
-          <h5>Student Support Chatbot</h5>
-          <p class="mb-3">A production-grade RAG-based AI chatbot built for VLB Janakiammal College. Admin uploads PDFs (fee structure, admissions, exam schedules) → system auto-chunks &amp; embeds via OpenAI → stores vectors in Pinecone. Students register/login and ask questions in any of 6 languages — Tamil, Hindi, Telugu, Malayalam, Kannada, English — and get instant, accurate answers 24/7. Native Android app frontend built in Java (Android Studio). FastAPI backend with built-in speed monitor showing colour-coded ratings per request.</p>
-          <div class="mb-3">
-            <span class="ptag pt-b">Python</span><span class="ptag pt-b">FastAPI</span><span class="ptag pt-b">RAG</span><span class="ptag pt-b">OpenAI</span>
-            <span class="ptag pt-b">Pinecone</span><span class="ptag pt-b">MongoDB</span><span class="ptag pt-b">Android (Java)</span><span class="ptag pt-b">OpenRouter LLM</span>
-          </div>
-          <a href="https://github.com/arun-sw" class="proj-link" target="_blank">View on GitHub <i class="ti ti-arrow-right"></i></a>
-        </div>
-      </div>
-      <!-- Other projects -->
-      <div class="col-md-6">
-        <div class="proj-card">
-          <div class="proj-stripe s-green"></div>
-          <div class="proj-icon pi-g"><i class="ti ti-server"></i></div>
-          <h5>Java Full-Stack Web App</h5>
-          <p class="mb-3">A full-stack application with Spring Boot backend and React frontend, integrating MySQL for data persistence. Demonstrates REST API design, JWT authentication, and component-based UI architecture.</p>
-          <div class="mb-3"><span class="ptag pt-g">Spring Boot</span><span class="ptag pt-g">React</span><span class="ptag pt-g">MySQL</span><span class="ptag pt-g">REST API</span></div>
-          <a href="https://github.com/arun-sw" class="proj-link" target="_blank">View on GitHub <i class="ti ti-arrow-right"></i></a>
-        </div>
-      </div>
-      <div class="col-md-6">
-        <div class="proj-card">
-          <div class="proj-stripe s-red"></div>
-          <div class="proj-icon pi-r"><i class="ti ti-chart-bar"></i></div>
-          <h5>Data Analytics Dashboard</h5>
-          <p class="mb-3">An interactive Power BI dashboard analyzing academic and organizational datasets. Showcases data visualization, DAX formulas, and storytelling through charts and KPIs for actionable insights.</p>
-          <div class="mb-3"><span class="ptag pt-r">Power BI</span><span class="ptag pt-r">SQL</span><span class="ptag pt-r">Excel</span><span class="ptag pt-r">DAX</span></div>
-          <a href="https://github.com/arun-sw" class="proj-link" target="_blank">View on GitHub <i class="ti ti-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="py-5" id="projects"><div class="container py-4">
+<div class="sec-label">Portfolio</div><h2 class="sec-title">Selected projects</h2>
+<p class="sec-sub mb-4">Three projects that show how I build APIs, connect services, and test code.</p>
+<div class="row g-4">
+<article class="col-md-6 col-xl-4"><div class="proj-card">
+<div class="proj-stripe s-blue" aria-hidden="true"></div>
+<div class="proj-icon pi-b" aria-hidden="true"><i class="ti ti-server"></i></div>
+<h3>Course Blogging Platform</h3><p>Built a full-stack app for publishing and finding course notes. Added JWT and Google sign-in, MySQL-backed APIs, and Kafka notifications for new posts.</p><div class="mb-3"><span class="ptag pt-b">Java</span><span class="ptag pt-b">Spring Boot</span><span class="ptag pt-b">React</span><span class="ptag pt-b">MySQL</span><span class="ptag pt-b">Kafka</span></div>
+<a class="proj-link" href="https://github.com/arun-sw/Course-Blogging-Platform">View course platform code <span aria-hidden="true">↗</span></a></div></article>
+<article class="col-md-6 col-xl-4"><div class="proj-card">
+<div class="proj-stripe s-green" aria-hidden="true"></div>
+<div class="proj-icon pi-g" aria-hidden="true"><i class="ti ti-robot"></i></div>
+<h3>Student Support Chatbot</h3><p>Built a FastAPI backend and a Java Android app that answer student questions from college documents. A colour-coded dashboard tracks response times.</p><div class="mb-3"><span class="ptag pt-g">Python</span><span class="ptag pt-g">FastAPI</span><span class="ptag pt-g">RAG</span><span class="ptag pt-g">Android</span></div>
+<a class="proj-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7477662973268860928/">See chatbot demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="col-md-6 col-xl-4"><div class="proj-card">
+<div class="proj-stripe s-red" aria-hidden="true"></div>
+<div class="proj-icon pi-r" aria-hidden="true"><i class="ti ti-chart-bar"></i></div>
+<h3>PanamaMatrix</h3><p>Contributed Java Vector API math, off-heap operations, and a native C integration demo to a team option-pricing project.</p><div class="mb-3"><span class="ptag pt-r">Java 25</span><span class="ptag pt-r">Vector API</span><span class="ptag pt-r">Off-heap</span><span class="ptag pt-r">C</span></div>
+<a class="proj-link" href="https://github.com/arun-sw/PanamaMatrix-Off-Heap-Quantitative-Pricing-Engine">View team project code <span aria-hidden="true">↗</span></a></div></article>
+</div></div></section>
 
 <!-- ═══════════ CHATBOT DEEP DIVE ═══════════ -->
 <section class="sec-alt py-5" id="chatbot">
   <div class="container py-4">
     <div class="sec-label">Deep Dive</div>
     <h2 class="sec-title">Student Support Chatbot</h2>
-    <p class="sec-sub mb-4">A production-grade RAG-powered AI chatbot making college information available 24/7 in 6 languages, with zero human intervention needed.</p>
+    <p class="sec-sub mb-4">A student project that retrieves answers from college documents. The example below is illustrative, not a live chatbot or official college guidance.</p>
 
     <!-- RAG Architecture -->
     <div class="arch-box mb-4">
@@ -395,20 +375,20 @@
           <div class="chat-bar">
             <div class="cd cd-r"></div><div class="cd cd-y"></div><div class="cd cd-g"></div>
             <span style="font-size:13px;font-weight:600;margin-left:6px">Student Support Bot</span>
-            <span style="margin-left:auto;font-size:11px;color:var(--accent2);display:flex;align-items:center;gap:4px"><i class="ti ti-circle-filled" style="font-size:8px"></i> Online</span>
+            <span style="margin-left:auto;font-size:11px;color:var(--accent2);display:flex;align-items:center;gap:4px"><i class="ti ti-circle-filled" style="font-size:8px"></i> Example transcript</span>
           </div>
           <div class="chat-msgs">
             <div class="msg m-bot">👋 Hello! I am the Student Support Assistant. How can I help you today?</div>
             <div class="msg m-usr">What is the fee structure for BCA?</div>
-            <div class="msg m-bot">📋 BCA Annual Fee: ₹18,500 (tuition) + ₹2,200 (lab) + ₹1,500 (exam fee). Scholarships available for BC/MBC students. Shall I explain the payment process?</div>
+            <div class="msg m-bot">I can look up the fee breakdown in the uploaded prospectus. Check the latest official prospectus for the current fees.</div>
             <div class="msg m-usr">What is the admission process?</div>
-            <div class="msg m-bot">BCA Admission: 10+2 pass with 45% minimum. Apply online → Submit marksheet + TC → Counselling on July 15. Do you need more details?</div>
+            <div class="msg m-bot">I can find the application steps in the uploaded admissions guide. Confirm requirements and dates with the college.</div>
           </div>
           <div class="chat-input-bar">
             <span style="font-size:11px;color:var(--muted)">Supports Tamil, Hindi, Telugu, English &amp; more...</span>
             <div class="d-flex align-items-center gap-2">
-              <span style="font-size:10px;color:var(--accent2);background:rgba(0,212,170,0.1);padding:2px 7px;border-radius:5px">🟢 Excellent — 0.8s</span>
-              <button class="send-btn"><i class="ti ti-send"></i></button>
+              <span style="font-size:10px;color:var(--accent2);background:rgba(0,212,170,0.1);padding:2px 7px;border-radius:5px">Example response rating</span>
+              
             </div>
           </div>
         </div>
@@ -419,7 +399,7 @@
         <div class="feat-item"><i class="ti ti-device-mobile feat-ic"></i><div class="feat-txt"><strong>Android App Frontend</strong> — Native Android app built in Java (Android Studio) with full register/login flow and persistent chat history.</div></div>
         <div class="feat-item"><i class="ti ti-bolt feat-ic"></i><div class="feat-txt"><strong>Speed Monitor</strong> — Built-in performance tracker with colour-coded ratings: 🟢 Excellent / 🟡 Good / 🟠 Average / 🔴 Slow per request.</div></div>
         <div class="feat-item"><i class="ti ti-shield-lock feat-ic"></i><div class="feat-txt"><strong>Secure Auth + MongoDB</strong> — Student register/login via FastAPI. All chat history &amp; user data persisted in MongoDB Atlas.</div></div>
-        <div class="feat-item"><i class="ti ti-server feat-ic"></i><div class="feat-txt"><strong>FastAPI Backend</strong> — RESTful API routes: /register, /login, /chat, /upload-doc, /admin. Async Python, production-ready.</div></div>
+        <div class="feat-item"><i class="ti ti-server feat-ic"></i><div class="feat-txt"><strong>FastAPI Backend</strong> — RESTful API routes: /register, /login, /chat, /upload-doc, /admin. Built with asynchronous Python.</div></div>
         <div class="mt-3">
           <span class="tech-pill" style="background:rgba(108,99,255,0.12);color:#a09cff;border:1px solid rgba(108,99,255,0.25)">Python</span>
           <span class="tech-pill" style="background:rgba(108,99,255,0.12);color:#a09cff;border:1px solid rgba(108,99,255,0.25)">FastAPI</span>
@@ -430,7 +410,7 @@
           <span class="tech-pill" style="background:rgba(108,99,255,0.12);color:#a09cff;border:1px solid rgba(108,99,255,0.25)">Android (Java)</span>
           <span class="tech-pill" style="background:rgba(108,99,255,0.12);color:#a09cff;border:1px solid rgba(108,99,255,0.25)">RAG</span>
         </div>
-        <a href="https://github.com/arun-sw" class="btn-grad mt-3 d-inline-flex" target="_blank"><i class="ti ti-brand-github"></i> View on GitHub</a>
+        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7477662973268860928/" class="btn-grad mt-3 d-inline-flex">See the chatbot demo</a>
       </div>
     </div>
   </div>
@@ -468,7 +448,7 @@
           <div class="edu-yr">2023 – 2026</div>
           <div class="edu-deg">Bachelor of Computer Applications (BCA)</div>
           <div class="edu-inst">VLB Janakiammal College of Arts &amp; Science · Bharathiyar University</div>
-          <span class="edu-score">80% · Graduating 2026</span>
+          <span class="edu-score">78% · Graduated 2026</span>
         </div>
         <div class="edu-item">
           <div class="edu-dot"></div>
@@ -490,52 +470,20 @@
 </section>
 
 <!-- ═══════════ CONTACT ═══════════ -->
-<section class="py-5" id="contact">
-  <div class="container py-4">
-    <div class="sec-label">Get In Touch</div>
-    <h2 class="sec-title">Let's Connect</h2>
-    <p class="sec-sub mb-5">Open to internships, entry-level roles, and collaboration on exciting projects. Let's build something together!</p>
-    <div class="row g-4">
-      <div class="col-lg-5">
-        <p style="font-size:14px;color:var(--muted);line-height:1.75;margin-bottom:24px">I'm actively looking for my first professional opportunity in software development or web technologies. Whether you have a role, a project idea, or just want to chat tech — reach out!</p>
-        <a href="mailto:arunml2205@gmail.com" class="contact-link"><i class="ti ti-mail cl-ic"></i> arunml2205@gmail.com</a>
-        <a href="tel:+918667753191" class="contact-link"><i class="ti ti-phone cl-ic"></i> +91 86677 53191</a>
-        <a href="https://linkedin.com/in/arunkumar-murugan-5b6173274" class="contact-link" target="_blank"><i class="ti ti-brand-linkedin cl-ic"></i> linkedin.com/in/arunkumar-murugan</a>
-        <a href="https://github.com/arun-sw" class="contact-link" target="_blank"><i class="ti ti-brand-github cl-ic"></i> github.com/arun-sw</a>
-      </div>
-      <div class="col-lg-7">
-        <div class="contact-form-box">
-          <div style="font-family:'Syne',sans-serif;font-size:18px;font-weight:700;margin-bottom:20px">Send a Message</div>
-          <div class="row g-3">
-            <div class="col-sm-6">
-              <label class="form-label">Your Name</label>
-              <input type="text" class="form-control" placeholder="e.g. Megha">
-            </div>
-            <div class="col-sm-6">
-              <label class="form-label">Email</label>
-              <input type="email" class="form-control" placeholder="you@company.com">
-            </div>
-            <div class="col-12">
-              <label class="form-label">Message</label>
-              <textarea class="form-control" rows="4" placeholder="Hi Arunkumar, I'd like to discuss..."></textarea>
-            </div>
-            <div class="col-12">
-              <button class="btn-grad w-100 justify-content-center" onclick="alert('Thank you! Reach out directly at arunml2205@gmail.com')">
-                <i class="ti ti-send"></i> Send Message
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="py-5" id="contact"><div class="container py-4">
+<div class="sec-label">Contact</div><h2 class="sec-title">Let’s connect</h2>
+<p class="sec-sub mb-4">I’m available to join immediately and open to relocating for an entry-level Java backend or full-stack role.</p>
+<div class="d-flex flex-wrap gap-2">
+<a class="btn-grad" href="mailto:arunml2205@gmail.com">Email me</a>
+<a class="btn-out" href="https://www.linkedin.com/in/arunkumar-murugan-5b6173274/">LinkedIn</a>
+<a class="btn-out" href="https://github.com/arun-sw">GitHub</a>
+</div></div></section>
 
 <!-- ═══════════ FOOTER ═══════════ -->
 <footer>
   <div class="container">
-    <div>Designed &amp; built by <span>Arunkumar Murugan</span> · Coimbatore, Tamil Nadu</div>
-    <div style="margin-top:4px">BCA Final Year · Bharathiyar University · <span>2026</span></div>
+    <div>Designed &amp; built by <span>Arunkumar Murugan</span> · Tamil Nadu, India</div>
+    <div style="margin-top:4px">BCA Graduate · Bharathiar University · <span>2026</span></div>
   </div>
 </footer>
 
