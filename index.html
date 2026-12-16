@@ -183,6 +183,14 @@
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   }
+  /* Experience layout */
+  .experience-layout { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 2fr); gap:clamp(24px, 5vw, 64px); align-items:start; }
+  .experience-context { border-left:3px solid var(--accent2); padding-left:18px; }
+  .experience-context p { color:var(--muted); margin-bottom:6px; }
+  .experience-context .exp-org { color:var(--text); font-size:1.1rem; }
+  .experience-details { margin:0; }
+  .experience-details h3 { color:var(--text); margin:0 0 16px; font-size:1.25rem; }
+  @media (max-width:767px) { .experience-layout { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
@@ -247,24 +255,22 @@
 <!-- ═══════════ EXPERIENCE ═══════════ -->
 <section class="sec-alt py-5" id="experience">
   <div class="container py-4">
-    <div class="sec-label">Where I've Worked</div>
-    <h2 class="sec-title">Experience</h2>
-    <p class="sec-sub mb-5">Hands-on industry experience building backend systems alongside academics.</p>
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <div class="exp-card">
-          <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
-            <div class="exp-role">Java Full Stack Engineering Intern</div>
-            <span class="exp-current-badge"><span class="dot"></span> Completed</span>
-          </div>
-          <div class="exp-org">VollMoon Technologies</div>
-          <div class="exp-meta">3-month internship · Completed October 2026 · Tiruchirappalli</div>
-          <ul class="exp-list">
-            <li>Worked on backend application development using <strong>Java and Spring Boot</strong>.</li>
-            <li>Worked with <strong>Microservices Architecture</strong> and RESTful APIs.</li>
-            <li>Used technologies including <strong>Spring Boot, Kafka, Docker, MySQL, and API Gateway</strong>.</li>
-          </ul>
-        </div>
+    <div class="sec-label">Backend development</div>
+    <h2 class="sec-title mb-4">Experience</h2>
+    <div class="exp-card experience-layout">
+      <div class="experience-context">
+        <p class="exp-org">VollMoon Technologies</p>
+        <p>3-month internship</p>
+        <p>Completed October 2026</p>
+        <p>Tiruchirappalli</p>
+      </div>
+      <div class="experience-details">
+        <h3>Java Full Stack Engineering Intern</h3>
+        <ul class="exp-list">
+          <li>Developed backend features in <strong>Java and Spring Boot</strong> and integrated MySQL using Spring Data JPA.</li>
+          <li>Built and consumed <strong>REST APIs</strong> in a microservices architecture and routed requests through an API gateway.</li>
+          <li>Used <strong>Kafka</strong> for asynchronous messaging and <strong>Docker</strong> to run the services locally.</li>
+        </ul>
       </div>
     </div>
   </div>
